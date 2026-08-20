@@ -5,12 +5,50 @@
     { "id": 3, "name": "Level 3 (Advanced)", "passCriteriaScore": 70 },
     { "id": 4, "name": "Level 4 (Expert)", "passCriteriaScore": 80 }
   ],
-  "benefits": [
-    { "id": 1, "levelId": 1, "title": "Basic Access", "description": "Access to standard CA?T services." },
-    { "id": 2, "levelId": 2, "title": "Priority Support", "description": "Get faster response from our support team." },
-    { "id": 3, "levelId": 3, "title": "Free Merchandise", "description": "Receive a free CA?T T-Shirt annually." },
-    { "id": 4, "levelId": 4, "title": "VIP Lounge", "description": "Access to VIP lounges worldwide." }
-  ],
+ "benefits": [
+  {
+    "id": 1,
+    "levelId": 1,
+    "title": "Benefit 1 for Level 1",
+    "description": "Description 1 for Level 1"
+  },
+  {
+    "id": 2,
+    "levelId": 1,
+    "title": "Benefit 2 for Level 1",
+    "description": "Description 2 for Level 1"
+  },
+   {
+    "id": 3,
+    "levelId": 1,
+    "title": "Benefit 3 for Level 1",
+    "description": "Description 3 for Level 1"
+  },
+  {
+    "id": 4,
+    "levelId": 2,
+    "title": "Benefit 1 for Level 2",
+    "description": "Description 1 for Level 2"
+  },
+   {
+    "id": 5,
+    "levelId": 2,
+    "title": "Benefit 2 for Level 2",
+    "description": "Description 2 for Level 2"
+  },
+  {
+    "id": 6,
+    "levelId": 3,
+    "title": "Benefit 1 for Level 3",
+    "description": "Description 1 for Level 3"
+  },
+  {
+    "id": 7,
+    "levelId": 4,
+    "title": "Benefit 1 for Level 4",
+    "description": "Description 1 for Level 4"
+  }
+],
   "services": [
     { "id": 1, "levelId": 1, "serviceName": "Standard Booking", "badgeImage": "https://placehold.co/50/gray/white?text=L1" },
     { "id": 2, "levelId": 2, "serviceName": "Fast Lane Booking", "badgeImage": "https://placehold.co/50/blue/white?text=L2" },
